@@ -23,9 +23,9 @@ Specifically, I am currently focusing on analyzing large-scale omics data from c
 
 [![GitHub stats](https://github-stats-extended.vercel.app/api?username=hsiaoyi0504)](https://github.com/stats-organization/github-stats-extended)
 
-I use Python, R and JavaScript routinely. Additionally, I write some C++, Java, MATLAB codes randomly. However, based on the line counts, I wrote HTML the most :fearful:. Check some of my projects below!
+I use Python, R and JavaScript routinely. Additionally, I write some C++, Java, MATLAB codes randomly. However, based on the `public` line counts, I wrote HTML the most :fearful:. Check some of my projects below!
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hsiaoyi0504&langs_count=10)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=hsiaoyi0504&langs_count=10)](https://github.com/anuraghazra/github-readme-stats)
 
 ## Project status
 
