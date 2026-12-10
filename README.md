@@ -25,7 +25,7 @@ Specifically, I am currently focusing on analyzing large-scale omics data from c
 
 I use Python, R and JavaScript routinely. Additionally, I write some C++, Java, MATLAB codes randomly. However, based on the `public` line counts, I wrote HTML the most :fearful:. Check some of my projects below!
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=hsiaoyi0504&langs_count=10)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=hsiaoyi0504&langs_count=10&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=hsiaoyi0504&langs_count=10&theme=dark_github)
 
 ## Project status
 
@@ -49,3 +49,4 @@ I use Python, R and JavaScript routinely. Additionally, I write some C++, Java, 
 |[remap-gff3](https://github.com/NAL-i5K/remap-gff3)|[![Build Status](https://app.travis-ci.com/NAL-i5K/remap-gff3.svg?branch=master)](https://app.travis-ci.com/NAL-i5K/remap-gff3)|
 |[Assembly_Metrics_Toolkit](https://github.com/NAL-i5K/Assembly_Metrics_Toolkit)|[![Build Status](https://app.travis-ci.com/NAL-i5K/Assembly_Metrics_Visualization.svg?branch=master)](https://app.travis-ci.com/NAL-i5K/Assembly_Metrics_Visualization) [![Build status](https://ci.appveyor.com/api/projects/status/pnflujnpvf6v7ilj/branch/master?svg=true)](https://ci.appveyor.com/project/hsiaoyi0504/assembly-metrics-toolkit/branch/master)|
 |[wiggle-tools](https://github.com/NAL-i5K/wiggle-tools)|[![Build Status](https://app.travis-ci.com/NAL-i5K/wiggle-tools.svg?branch=master)](https://app.travis-ci.com/NAL-i5K/wiggle-tools)|
+
